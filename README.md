@@ -224,7 +224,7 @@ python pha_classification.py
 
 ## Live Application
 
-Streamlit Cloud deployment link will be added after deployment.
+[Launch Planetary Defense Analytics](https://planetary-defense-analytics-ks.streamlit.app/)
 
 ## Limitations
 
