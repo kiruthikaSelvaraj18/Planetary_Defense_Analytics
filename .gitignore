@@ -1,0 +1,7 @@
+pha_dataset.csv
+pha_baseline_model.pkl
+*.code-workspace
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
